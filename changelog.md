@@ -2,10 +2,17 @@
 
 ## Unreleased
 
+## 0.0.4 - 11.30.2026
+
+### Changed
+- `readme.txt` is expanded: the Description is a full description of the theme instead of two sentences, the FAQ answers six questions (ClassicPress vs WordPress, colors and fonts, header image, full width pages, footer text, getting help), there is a Screenshots section, and the Upgrade Notice covers 0.0.3.
+- The readme tags now match `style.css` (one-column, threaded-comments, translation-ready, two-columns).
+- The changelog wording in `readme.txt` and `changelog.md` is self-contained.
+
 ## 0.0.3 - 11.24.2026
 
 ### Changed
-- `readme.txt` is rewritten in Amicable's format: a `=== Beyond Expectations ===` title and `== ==` headings throughout, with a `== Copyright ==` section at the end. The ClassicPress Directory update check finds the theme description now, so the directory picks up new versions.
+- `readme.txt` is rewritten in the standard directory format: a `=== Beyond Expectations ===` title and `== ==` headings throughout, with a `== Copyright ==` section at the end. The ClassicPress Directory update check finds the theme description now, so the directory picks up new versions.
 - The legacy 0.0.1-0.2.2 changelog entries are removed from `readme.txt`; the Changelog lists only the current versions.
 
 ## 0.0.2 - 11.24.2026
@@ -38,13 +45,13 @@ The first release of Beyond Expectations for ClassicPress, rebuilt on the [Backd
 ### Added
 - Customizer panels Theme: Global, Theme: Header, Theme: Content and Theme: Footer (`backdrop-dev/customize`), with a Layout section (content with sidebar or full width, as a radio image control), a Feature Image section (the size of a page's featured image) and a Credit section (a random "powered by" line, or your own footer text).
 - Appearance > Beyond Expectations Settings with three tabs: General (a private page to show on a 404 error, and options to turn off the emoji scripts, the toolbar and the embed script), Themes and Plugins (recommended plugins from `config/plugins.json`).
-- Comment views like Amicable: `public/views/comments/default.php`, `public/views/comment/default.php` and `public/views/comment/ping.php`. Each comment shows the avatar, author and the date · Edit · Reply links in its header, and "In reply to" from the third level down.
+- Comment views: `public/views/comments/default.php`, `public/views/comment/default.php` and `public/views/comment/ping.php`. Each comment shows the avatar, author and the date · Edit · Reply links in its header, and "In reply to" from the third level down.
 - A "Skip to content" link, and the search toggle can be opened with the keyboard.
 - `changelog.md`.
 
 ### Changed
 - Built on the Backdrop framework 2.0 and its packages, installed with Composer: view, template hierarchy, template helpers, template manager, theme, pagination, attr, fonts, icons, customize and tools.
-- The `app/` and `config/` folders follow Amicable's layout (`CleanCP`, `Customize`, `PluginManager`, `Settings`, `Template`, `ThemeManager`, `Tools`, `Vite`).
+- The `app/` and `config/` folders follow the framework's package layout (`CleanCP`, `Customize`, `PluginManager`, `Settings`, `Template`, `ThemeManager`, `Tools`, `Vite`).
 - Templates are views in `public/views`, loaded by the template hierarchy; `index.php` is the only template in the theme root.
 - Markup uses BEM class names (`entry__title`, `site-header__branding`, `primary-navigation__toggle`, `comment__meta` and so on), and the attr package builds the html, body, entry, comment and layout attributes.
 - Styles and scripts are built with Vite and Sass from `resources/` into `public/assets`. `style.css` only holds the theme header.
