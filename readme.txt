@@ -1,6 +1,6 @@
 === Beyond Expectations ===
 Contributors: luthemes
-Tags: custom-background, custom-header, right-sidebar
+Tags: custom-background, custom-header, one-column, right-sidebar, threaded-comments, translation-ready, two-columns
 Requires at least: 6.2
 Tested up to: 6.2
 Stable tag: 0.0.3
@@ -8,7 +8,14 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
+== Description ==
+Beyond Expectations is a responsive theme for ClassicPress, built on the Backdrop framework 2.0.
 
+It is a standard design with responsive capability: a clean layout that adapts from desktop to phone, with a custom header image, primary and social menus, and a right sidebar. Pages can use the default sidebar layout, a custom sidebar, or a full width template with no sidebar.
+
+The Customizer gives you control without touching code: 13 color settings and 4 typography settings with live preview, layout options, featured image sizes (banner, large or full), and a footer credit you can replace with your own text. The mobile menu sits at the bottom left, where your thumb already is, and the theme includes a skip link and keyboard access to the search toggle.
+
+Fonts (Fira Sans for headings, Merriweather for body text) are loaded locally, and icons are inline SVG, so the theme makes no requests to outside services for fonts or icons. It is translation-ready, and the settings page (Appearance -> Beyond Expectations Settings) lets you choose a private page for 404 errors, turn off emoji scripts, the toolbar and embeds, and see recommended plugins.
 
 == Installation ==
 0. When installing from the repository instead of a release zip, run `composer install --no-dev`, `npm install` and `npm run prod` in the theme folder first.
@@ -41,19 +48,32 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
    - Blog
 
 
-== Description ==
-Beyond Expectations is a responsive theme for ClassicPress, built on the Backdrop framework 2.0.
-
-Beyond Expectations is a standard design with responsive capability.
-
-
 == Frequently Asked Questions ==
-Not Available At the Moment
+= Does Beyond Expectations work with WordPress? =
+No. It is built for ClassicPress 2.0 on the Backdrop framework, and it is not made for WordPress.
 
+= How do I change the colors and fonts? =
+In your admin panel, go to Appearance -> Customize, then Theme Colors and Typography. Changes preview live before you publish them.
+
+= How do I add a header image? =
+Go to Appearance -> Customize, then Header > Header Image. If you remove your image, the default header image displays again.
+
+= How do I make a page full width? =
+Edit the page and choose the Full Width template. The Custom Sidebar template gives a page its own sidebar instead.
+
+= How do I change the footer text? =
+Go to Appearance -> Customize, then Footer > Credit. You can keep the default copyright line, show a random "powered by" line, or write your own text.
+
+= Where do I get help or report a problem? =
+Open an issue at https://github.com/luthemes/beyond-expectations/issues
+
+
+== Screenshots ==
+1. The homepage with the default header image, primary navigation and right sidebar.
 
 == Changelog ==
 Version: 0.0.3 - November 24, 2026
-- readme.txt rewritten in Amicable's format: `=== Beyond Expectations ===` title and `== ==` headings throughout, plus a Copyright section — the directory update check now finds the theme description
+- readme.txt rewritten in the standard directory format: `=== Beyond Expectations ===` title and `== ==` headings throughout, plus a Copyright section — the directory update check now finds the theme description
 - Removed the legacy 0.0.1-0.2.2 changelog entries; the Changelog lists only the current versions
 - See changelog.md for the full list
 
@@ -68,10 +88,10 @@ Version: 0.0.2 - November 24, 2026
 - See changelog.md for the full list
 
 Version: 0.0.1 - November 17, 2026
-- Rebuilt for ClassicPress on the Backdrop framework 2.0 and its Composer packages; app/ and config/ follow Amicable's layout
+- Rebuilt for ClassicPress on the Backdrop framework 2.0 and its Composer packages; app/ and config/ follow the framework's package layout
 - Customizer panels (Theme: Global, Header, Content, Footer) with Layout (radio image), Feature Image and footer Credit sections
 - Appearance > Beyond Expectations Settings with General (404 page, turn off emoji, toolbar and embeds), Themes and Plugins tabs
-- Comment views like Amicable (comments/default.php, comment/default.php, comment/ping.php)
+- Comment views (comments/default.php, comment/default.php, comment/ping.php)
 - Templates are views in public/views; markup uses BEM class names and the Backdrop attr package
 - Styles and scripts are built with Vite (Sass); Font Awesome is replaced by inline SVG icons (Iconoir)
 - Fonts: Fira Sans for headings and Merriweather for body text, loaded locally
@@ -81,6 +101,9 @@ Version: 0.0.1 - November 17, 2026
 - See changelog.md for the full list
 
 == Upgrade Notice ==
+= 0.0.3 =
+A readme-only release. There are no template, style or settings changes, so update as usual — nothing to do after updating.
+
 == Resources ==
 Header image (resources/images/header-image.jpg) and screenshot
 "Silhouette photography of person" by Greg Rakozy (https://unsplash.com/@grakozy)
