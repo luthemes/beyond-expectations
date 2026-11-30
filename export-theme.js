@@ -19,6 +19,7 @@ const exportPath = 'beyond-expectations'; // folder to export into
 // root-level files to include
 const files = [
   'changelog.md',
+  'chassis.json',
   'functions.php',
   'index.php',
   'readme.txt',

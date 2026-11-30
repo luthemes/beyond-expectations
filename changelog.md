@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.0.5 - 11.30.2026
+
+### Fixed
+- `chassis.json` is included in the release build now. It was missing from the 0.0.4 zip because `export-theme.js` copies an explicit file list and `chassis.json` was not on it, so fresh installs fell back to the default design (dotted borders around entries and widgets, small header, system fonts).
+
 ## 0.0.4 - 11.30.2026
 
 ### Changed
