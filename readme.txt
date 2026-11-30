@@ -3,7 +3,7 @@ Contributors: luthemes
 Tags: custom-background, custom-header, one-column, right-sidebar, threaded-comments, translation-ready, two-columns
 Requires at least: 6.2
 Tested up to: 6.2
-Stable tag: 0.0.4
+Stable tag: 0.0.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,10 @@ Open an issue at https://github.com/luthemes/beyond-expectations/issues
 1. The homepage with the default header image, primary navigation and right sidebar.
 
 == Changelog ==
+Version: 0.0.5 - November 30, 2026
+- `chassis.json` is included in the release build now: the theme's design settings apply on install instead of falling back to the default design
+- See changelog.md for the full list
+
 Version: 0.0.4 - November 30, 2026
 - readme.txt expanded: fuller Description, a six-question FAQ, a Screenshots section and an Upgrade Notice
 - Tags aligned with style.css
